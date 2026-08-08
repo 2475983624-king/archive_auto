@@ -1,0 +1,26 @@
+; archive_auto 配置文件示例
+; 使用方式:把本文件复制为 config.ini,然后修改成你自己的设置
+; 用分号(;)开头的行是注释
+
+[Paths]
+; ★★★ 改成你自己的网盘下载目录 ★★★
+DownloadDir=
+
+; 解压输出目录(最终内容都在这里)。留空 = 下载目录下的"已解压的解压"文件夹
+; 说明:工具会自动递归解开套娃压缩包(rar/zip/7z),最终内容直接平铺进这个目录
+OutputDir=
+
+WinRARPath=C:\Program Files\WinRAR\WinRAR.exe
+
+[Options]
+; 解压密码(如果压缩包有密码,填这里;没有密码留空即可)
+Password=
+
+; 解压时是否覆盖已存在的文件(1=覆盖)
+Overwrite=1
+
+; 成功处理(递归解压完成)后自动删除原压缩包,只保留最终内容(1=删除)
+DeleteArchiveAfterExtract=1
+
+; 日志文件(默认在本程序同目录下)
+LogFile=archive_auto.log
